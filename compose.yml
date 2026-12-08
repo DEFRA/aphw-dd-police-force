@@ -23,7 +23,7 @@ services:
 
   ################################################################################
 
-  cdp-node-backend-no-db-template:
+  aphw-dd-police-force:
     build:
       context: .
       target: development
